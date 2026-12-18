@@ -1,0 +1,20 @@
+{
+  "standard": "ISO 286-2",
+  "description": "Common industrial rolling bearing shaft and housing fit classes (micrometers)",
+  "shaft_fits": [
+    { "class": "g6", "application": "Light radial loads, easy axial displacement (non-locating)" },
+    { "class": "h6", "application": "Normal stationary shaft load, inner ring axial sliding" },
+    { "class": "j5", "application": "Precision light/normal rotating load (spindles, electric motors)" },
+    { "class": "k5", "application": "Normal to heavy rotating radial load on shaft (d <= 100mm)" },
+    { "class": "m5", "application": "Heavy rotating load, shock/vibration (industrial gearboxes)" },
+    { "class": "n6", "application": "Very heavy radial load and high-shock duty (large roller bearings)" }
+  ],
+  "housing_fits": [
+    { "class": "G7", "application": "Free axial displacement in heated housings" },
+    { "class": "H7", "application": "Normal stationary housing load, standard split/solid housings" },
+    { "class": "J7", "application": "Light/normal indeterminate load, axial positioning" },
+    { "class": "K7", "application": "Indeterminate load with vibration (oscillating shafts)" },
+    { "class": "M7", "application": "Heavy indeterminate/rotating outer-ring load" }
+  ],
+  "interactive_calculator": "https://www.jmpbearings.com/tools/shaft-housing-fit-calculator"
+}
